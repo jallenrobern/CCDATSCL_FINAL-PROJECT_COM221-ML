@@ -1,0 +1,16 @@
+Date,Dance Practice Minutes,Practice Intensity,Physical Fatigue,Mood,Academic Productivity,Sleep Duration,Day Type
+2026-01-27,150,5,5,3,1,5.25,Weekday
+2026-01-28,0,1,2,2,2.45,5.75,Weekday
+2026-01-29,0,1,2,2,1.25,5,Weekday
+2026-01-30,35,2,3,4,0.45,6,Weekday
+2026-01-31,120,4,4,5,1,6.25,Weekend
+2026-02-01,0,1,1,5,0,7.25,Weekend
+2026-02-02,0,1,2,5,2,7,Weekday
+2026-02-03,0,1,3,4,2.42,6.75,Weekday
+2026-02-04,60,3,2,3,2,7,Weekday
+2026-02-05,45,2,2,2,1.5,7.5,Weekday
+2026-02-06,0,1,1,3,1,6,Weekday
+2026-02-07,40,2,2,4,0,7,Weekend
+2026-02-08,0,1,1,5,0,4.5,Weekend
+2026-02-09,45,2,2,4,2.5,8,Weekday
+2026-02-10,30,2,2,4,3.25,7.75,Weekday
